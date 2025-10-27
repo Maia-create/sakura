@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <header class="sticky-header">
+        <div class="header-container">
+            <div class="header-top">
+                <div class="header-search">
+                    <a href="#" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+                </div>
+                <button class="hamburger-menu" aria-label="Toggle menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <div class="header-icons">
+                    <a href="#" class="nav-link" id="login-trigger">
+                        <i class="fa-regular fa-user"></i>
+                        <span class="desktop-only">Log In</span>
+                    </a>
+                    <a href="#" class="nav-link" aria-label="Wishlist">
+                        <i class="fa-solid fa-gift"></i>
+                        <span>0</span>
+                    </a>
+                    <a href="#" class="nav-link" aria-label="Cart">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="header-middle">
+                <h1 class="logo"><a href="index.html">Sakura Blossoming</a></h1>
+            </div>
+            <nav class="header-bottom mobile-menu-hidden" id="mobile-nav">
+                <ul>
+                    <li class="mobile-only"><a href="#" class="nav-link" id="login-trigger-mobile">LOG IN</a></li>
+                    <li><a href="shop.html" class="nav-link">SHOP</a></li>
+                    <li><a href="about.html" class="nav-link">ABOUT</a></li>
+                    <li><a href="contact.html" class="nav-link">CONTACT</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="brand-divider">
+        <span>WOMEN'S APPAREL BRAND</span>
+    </div>
+    <main class="main-content">
+        <section class="carousel-container">
+            <div class="carousel-slides">
+                <div class="carousel-slide active">
+                    <img src="images/clot3.jpeg" alt="Spring collection">
+                </div>
+                <div class="carousel-slide">
+                    <img src="images/clot2.jpg" alt="Apparel Collection">
+                </div>
+                <div class="carousel-slide">
+                    <img src="images/clot1.jpg" alt="Fashion Model">
+                </div>
+            </div>
+            <button class="carousel-control prev" aria-label="Previous slide"><i
+                    class="fa-solid fa-chevron-left"></i></button>
+            <button class="carousel-control next" aria-label="Next slide"><i
+                    class="fa-solid fa-chevron-right"></i></button>
+            <div class="carousel-dots"></div>
+        </section>
+        <div class="brand-divider">
+            <span>FEATURED ITEMS</span>
+        </div>
+        <section class="product-grid">
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="images/cl4.jpg" alt="Azure Bloom Gown" class="product-image default-image">
+                    <img src="images/cl5.jpg" alt="Azure Bloom Gown hover" class="product-image hover-image">
+                    <div class="quick-view-overlay">
+                        <span>Quick View</span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Azure Bloom Gown</h3>
+                    <p class="price">$88.00</p>
+                </div>
+                <a href="#" class="add-to-cart-btn">Add to Cart</a>
+            </div>
+            <div class="product-card">
+                <div class="product-image-container">
+                    <img src="images/cl6.jpg" alt="Ethereal Blossom Tulle Dress" class="product-image default-image">
+                    <img src="images/cl7.jpg" alt="Ethereal Blossom Tulle Dress hover"
+                        class="product-image hover-image">
+                    <div class="quick-view-overlay">
+                        <span>Quick View</span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Ethereal Blossom Tulle Dress</h3>
+                    <p class="price">$20.00</p>
+                </div>
+                <a href="#" class="add-to-cart-btn">Add to Cart</a>
+            </div>
+            <div class="product-card">
+                <div class="bestseller-tag">Best Seller</div>
+                <div class="product-image-container">
+                    <img src="images/cl8.jpg" alt="Crimson Dragon" class="product-image default-image">
+                    <img src="images/cl9.jpg" alt="Crimson Dragon hover" class="product-image hover-image">
+                    <div class="quick-view-overlay">
+                        <span>Quick View</span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Crimson Dragon</h3>
+                    <p class="price">$78.00</p>
+                </div>
+                <a href="#" class="add-to-cart-btn">Add to Cart</a>
+            </div>
+        </section>
+        <div class="shop-all-container">
+            <a href="#" class="shop-all-btn">Shop All</a>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-logo-container">
+                <h2 class="footer-logo">Sakura Blossoming</h2>
+                <hr class="footer-divider">
+            </div>
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <nav>
+                        <ul>
+                            <li><a href="shop.html">Shop</a></li>
+                            <li><a href="#">Gift Card</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="#">Journal</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="footer-column">
+                    <nav>
+                        <ul>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Shipping & Returns</a></li>
+                            <li><a href="#">Store Policy</a></li>
+                            <li><a href="#">Payments</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="footer-column">
+                    <p>info@my-domain.com</p>
+                    <p>500 Terry Francine Street</p>
+                    <p>San Francisco, CA 94158</p>
+                    <p>Tel: 123-456-7890</p>
+                </div>
+                <div class="footer-column">
+                    <p>Sign up. Stay stylish!</p>
+                    <form class="newsletter-form">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" class="footer-input" placeholder="Enter your email"
+                            required>
+                        <div class="checkbox-container">
+                            <input type="checkbox" id="subscribe" name="subscribe">
+                            <label for="subscribe">Yes, subscribe me to your newsletter. *</label>
+                        </div>
+                        <button type="submit" class="footer-button">Subscribe Now</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom-bar">
+            <p>© 2025 by Sakura Blossoming. Powered and secured by <a href="#">Maia</a></p>
+        </div>
+    </footer>
+    <div class="chat-icon">
+        <i class="fa-solid fa-comment-dots"></i>
+    </div>
+    <div class="modal hidden" id="login-modal">
+        <div class="modal-content">
+            <button class="close-btn" aria-label="Close login form">&times;</button>
+            <h2>Log In</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-email">Email or Username</label>
+                    <input type="text" id="login-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" name="password" required>
+                </div>
+                <button type="submit" class="modal-button">Log In</button>
+                <p class="form-link">Forgot password?</p>
+                <p class="form-link">Don't have an account? Sign Up</p>
+            </form>
+        </div>
+    </div>
+    <div class="modal hidden" id="quick-view-modal">
+    <div class="modal-content quick-view-content">
+        <button class="close-btn" aria-label="Close product view">&times;</button>
+        <div class="quick-view-body">
+            <div class="quick-view-image">
+                <img src="images/cl4.jpg" alt="Product image" id="modal-product-image">
+                <div class="modal-image-dots">
+                    <span class="dot active" data-slide-index="0"></span>
+                    <span class="dot" data-slide-index="1"></span>
+                    <span class="dot" data-slide-index="2"></span>
+                    </div>
+            </div>
+            <div class="quick-view-details">
+    <h2 id="modal-product-title">Product Name</h2>
+    <p class="price" id="modal-product-price">$0.00</p>
+    <p class="sku">SKU: <span id="modal-product-sku">0000</span></p>
+
+    <div class="form-group">
+        <label>Color *</label>
+        <div class="color-swatches">
+            <span class="color-swatch active" style="background-color: #f7f3e8;" data-color="Beige"></span>
+            <span class="color-swatch" style="background-color: #d2b48c;" data-color="Tan"></span>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label for="modal-quantity">Quantity *</label>
+        <div class="quantity-selector">
+            <button class="quantity-btn" id="modal-quantity-minus" aria-label="Decrease quantity">-</button>
+            <input type="number" id="modal-quantity" value="1" min="1" aria-label="Quantity">
+            <button class="quantity-btn" id="modal-quantity-plus" aria-label="Increase quantity">+</button>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label for="modal-size">Size *</label>
+        <div class="select-wrapper">
+            <select id="modal-size" name="size" required> <option value="" disabled selected>Select</option>
+                <option value="small">Small</option>
+                <option value="medium">Medium</option>
+                <option value="large">Large</option>
+                <option value="one-size">One Size</option>
+            </select>
+            <i class="fa-solid fa-chevron-down select-arrow"></i>
+        </div>
+    </div>
+    <button type="submit" class="modal-button">Add to Cart</button>
+    <a href="#" class="view-more-details" id="modal-view-details">View More Details</a>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>

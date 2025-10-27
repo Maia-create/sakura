@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakura Blossoming - About</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="sticky-header">
+        <div class="header-container">
+            <div class="header-top">
+                <div class="header-search">
+                    <a href="#" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+                </div>
+
+                <button class="hamburger-menu" aria-label="Toggle menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div class="header-icons">
+                    <a href="#" class="nav-link" id="login-trigger">
+                        <i class="fa-regular fa-user"></i>
+                        <span class="desktop-only">Log In</span>
+                    </a>
+                    <a href="#" class="nav-link" aria-label="Wishlist">
+                        <i class="fa-solid fa-gift"></i>
+                        <span>0</span>
+                    </a>
+                    <a href="#" class="nav-link" aria-label="Cart">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="header-middle">
+                <h1 class="logo"><a href="index.html">Sakura Blossoming</a></h1>
+            </div>
+            <nav class="header-bottom mobile-menu-hidden" id="mobile-nav">
+                <ul>
+                    <li class="mobile-only"><a href="#" class="nav-link" id="login-trigger-mobile">LOG IN</a></li>
+                    <li><a href="shop.html" class="nav-link">SHOP</a></li>
+                    <li><a href="about.html" class="nav-link active-link">ABOUT</a>
+                    </li>
+                    <li><a href="contact.html" class="nav-link">CONTACT</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="brand-divider">
+        <span>BEHIND THE BRAND</span>
+    </div>
+
+    <main class="about-main-content">
+        <section class="about-hero">
+            <div class="about-image-container">
+                <img src="images/about.jpg" alt="Sakura Blossoming brand" class="about-main-image">
+                <img src="images/about2.jpg" alt="Leaf detail" class="about-leaf-image">
+            </div>
+        </section>
+
+        <section class="about-text-container">
+            <p>I'm a paragraph. Click here to add your own text and edit me. I'm a great place for you to tell a story
+                and let your users know a little more about you.</p>
+            <p>I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click “Edit Text” or double
+                click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere
+                you like on your page. I’m a great place for you to tell a story and let your users know a little more
+                about me.</p>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-logo-container">
+                <h2 class="footer-logo">Sakura Blossoming</h2>
+                <hr class="footer-divider">
+            </div>
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <nav>
+                        <ul>
+                            <li><a href="shop.html">Shop</a></li>
+                            <li><a href="#">Gift Card</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="#">Journal</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="footer-column">
+                    <nav>
+                        <ul>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Shipping & Returns</a></li>
+                            <li><a href="#">Store Policy</a></li>
+                            <li><a href="#">Payments</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="footer-column">
+                    <p>info@my-domain.com</p>
+                    <p>500 Terry Francine Street</p>
+                    <p>San Francisco, CA 94158</p>
+                    <p>Tel: 123-456-7890</p>
+                </div>
+                <div class="footer-column">
+                    <p>Sign up. Stay stylish!</p>
+                    <form class="newsletter-form">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" class="footer-input" placeholder="Enter your email"
+                            required>
+                        <div class="checkbox-container">
+                            <input type="checkbox" id="subscribe" name="subscribe">
+                            <label for="subscribe">Yes, subscribe me to your newsletter. *</label>
+                        </div>
+                        <button type="submit" class="footer-button">Subscribe Now</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom-bar">
+            <p>© 2025 by Sakura Blossoming. Powered and secured by <a href="#">Maia</a></p>
+        </div>
+    </footer>
+    <div class="chat-icon">
+        <i class="fa-solid fa-comment-dots"></i>
+    </div>
+
+    <div class="modal hidden" id="login-modal">
+        <div class="modal-content">
+            <button class="close-btn" aria-label="Close login form">&times;</button>
+            <h2>Log In</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-email">Email or Username</label>
+                    <input type="text" id="login-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" name="password" required>
+                </div>
+                <button type="submit" class="modal-button">Log In</button>
+                <p class="form-link">Forgot password?</p>
+                <p class="form-link">Don't have an account? Sign Up</p>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

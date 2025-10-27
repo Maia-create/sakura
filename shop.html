@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakura Blossoming - Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="sticky-header">
+        <div class="header-container">
+            <div class="header-top">
+                <div class="header-search">
+                    <a href="#" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+                </div>
+
+                <button class="hamburger-menu" aria-label="Toggle menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div class="header-icons">
+                    <a href="#" class="nav-link" id="login-trigger">
+                        <i class="fa-regular fa-user"></i>
+                        <span class="desktop-only">Log In</span>
+                    </a>
+                    <a href="#" class="nav-link" aria-label="Wishlist">
+                        <i class="fa-solid fa-gift"></i>
+                        <span>0</span>
+                    </a>
+                    <a href="#" class="nav-link" aria-label="Cart">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="header-middle">
+                <h1 class="logo"><a href="index.html">Sakura Blossoming</a></h1>
+            </div>
+            <nav class="header-bottom mobile-menu-hidden" id="mobile-nav">
+                <ul>
+                    <li class="mobile-only"><a href="#" class="nav-link" id="login-trigger-mobile">LOG IN</a></li>
+                    <li><a href="shop.html" class="nav-link">SHOP</a></li>
+                    <li><a href="about.html" class="nav-link">ABOUT</a></li>
+                    <li><a href="contact.html" class="nav-link">CONTACT</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="brand-divider">
+        <span>WOMEN'S APPAREL BRAND</span>
+    </div>
+    <main class="shop-main-content">
+
+        <aside class="shop-sidebar">
+            <h4>Browse by</h4>
+            <ul class="browse-nav">
+                <li><a href="#" id="filter-all">All Products</a></li>
+                <li><a href="#" id="request-items">Request items</a></li>
+
+            </ul>
+
+            <h4>Filter by</h4>
+
+            <div class="filter-group">
+                <button class="filter-toggle" aria-expanded="true" aria-controls="filter-type">
+                    <span>Product type</span>
+                    <i class="fa-solid fa-minus"></i>
+                </button>
+                <div class="filter-content" id="filter-type">
+                    <label><input type="checkbox" class="type-filter" data-filter="dress"> Dresses</label>
+                    <label><input type="checkbox" class="type-filter" data-filter="top"> Tops</label>
+                    <label><input type="checkbox" class="type-filter" data-filter="bag"> Bags</label>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <button class="filter-toggle" aria-expanded="true" aria-controls="filter-price">
+                    <span>Price</span>
+                    <i class="fa-solid fa-minus"></i>
+                </button>
+                <div class="filter-content" id="filter-price">
+                    <div class="price-filter">
+                        <input type="number" id="min-price" value="20" aria-label="Minimum price">
+                        <span>-</span>
+                        <input type="number" id="max-price" value="120" aria-label="Maximum price">
+                    </div>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <button class="filter-toggle" aria-expanded="true" aria-controls="filter-color">
+                    <span>Color</span>
+                    <i class="fa-solid fa-minus"></i>
+                </button>
+                <div class="filter-content" id="filter-color">
+                    <div class="color-swatch-container">
+                        <button class="color-swatch" style="background-color: #f5f5dc;" aria-label="Beige"></button>
+                        <button class="color-swatch" style="background-color: #ffffff; border: 1px solid #ddd;"
+                            aria-label="White"></button>
+                        <button class="color-swatch" style="background-color: #d2b48c;" aria-label="Tan"></button>
+                        <button class="color-swatch" style="background-color: #808080;" aria-label="Gray"></button>
+                        <button class="color-swatch" style="background-color: #000000;" aria-label="Black"></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <button class="filter-toggle" aria-expanded="true" aria-controls="filter-size">
+                    <span>Size</span>
+                    <i class="fa-solid fa-minus"></i>
+                </button>
+                <div class="filter-content" id="filter-size">
+                    <label><input type="checkbox"> Large</label>
+                    <label><input type="checkbox"> Medium</label>
+                    <label><input type="checkbox"> Small</label>
+                    <label><input type="checkbox"> One size</label>
+                </div>
+            </div>
+
+        </aside>
+
+        <section class="shop-products-container">
+
+            <div class="shop-header">
+                <h2>All Products</h2>
+
+                <div class="custom-sort" id="custom-sort">
+                    <button class="sort-trigger" aria-controls="sort-options" aria-expanded="false">
+                        <span id="sort-by-text">Sort by: Recommended</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <ul class="sort-options hidden" id="sort-options">
+                        <li data-value="recommended" class="active">Recommended</li>
+                        <li data-value="newest">Newest</li>
+                        <li data-value="price-low-high">Price (low to high)</li>
+                        <li data-value="price-high-low">Price (high to low)</li>
+                        <li data-value="name-a-z">Name A-Z</li>
+                        <li data-value="name-z-a">Name Z-A</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="product-grid shop-page-grid">
+
+                <div class="product-card shop-item" data-featured="true" data-category="dress">
+                    <div class="product-image-container">
+                        <img src="images/cl4.jpg" alt="Azure Bloom Gown" class="product-image default-image">
+                        <img src="images/cl5.jpg" alt="Azure Bloom Gown hover" class="product-image hover-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Azure Bloom Gown</h3>
+                        <p class="price">$88.00</p>
+                    </div>
+                    <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card shop-item" data-featured="true" data-category="dress">
+                    <div class="product-image-container">
+                        <img src="images/cl6.jpg" alt="Ethereal Blossom Tulle Dress"
+                            class="product-image default-image">
+                        <img src="images/cl7.jpg" alt="Ethereal Blossom Tulle Dress hover"
+                            class="product-image hover-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ethereal Blossom Tulle Dress</h3>
+                        <p class="price">$20.00</p>
+                    </div>
+                    <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card shop-item" data-featured="true" data-category="dress">
+                    <div class="bestseller-tag">Best Seller</div>
+                    <div class="product-image-container">
+                        <img src="images/cl8.jpg" alt="Crimson Dragon" class="product-image default-image">
+                        <img src="images/cl9.jpg" alt="Crimson Dragon hover" class="product-image hover-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Crimson Dragon</h3>
+                        <p class="price">$78.00</p>
+                    </div>
+                    <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card shop-item" data-category="accessory">
+                    <div class="product-image-container">
+                        <img src="images/clot1.jpg" alt="Hoop Earrings" class="product-image default-image">
+                        <img src="images/clot2.jpg" alt="Hoop Earrings hover" class="product-image hover-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Hoop Earrings</h3>
+                        <p class="price">$65.00</p>
+                    </div>
+                    <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card shop-item" data-category="top">
+                    <div class="sale-tag">Sale</div>
+                    <div class="product-image-container">
+                        <img src="images/clot3.jpeg" alt="Pink Blouse" class="product-image default-image">
+                        <img src="images/cl4.jpg" alt="Pink Blouse hover" class="product-image hover-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pink Blouse</h3>
+                        <p class="price"><del>$90.00</del> $75.00</p>
+                    </div>
+                    <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card shop-item" data-category="accessory">
+                    <div class="product-image-container">
+                        <img src="images/cl5.jpg" alt="Silver Earrings" class="product-image default-image">
+                        <img src="images/cl6.jpg" alt="Silver Earrings hover" class="product-image hover-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Silver Earrings</h3>
+                        <p class="price">$95.00</p>
+                    </div>
+                    <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card shop-item" data-category="dress">
+                    <div class="product-image-container">
+                        <img src="images/cl7.jpg" alt="Linen Dress" class="product-image default-image">
+                        <img src="images/cl8.jpg" alt="Linen Dress hover" class="product-image hover-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Linen Dress</h3>
+                        <p class="price">$120.00</p>
+                    </div>
+                    <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card shop-item" data-category="accessory">
+                    <div class="product-image-container">
+                        <img src="images/cl9.jpg" alt="Sunglasses" class="product-image default-image">
+                        <img src="images/clot1.jpg" alt="Sunglasses hover" class="product-image hover-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pearl Sunglasses</h3>
+                        <p class="price">$40.00</p>
+                    </div>
+                    <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card shop-item" data-category="accessory">
+                    <div class="product-image-container">
+                        <img src="images/clot2.jpg" alt="Straw Hat" class="product-image default-image">
+                        <img src="images/clot3.jpeg" alt="Straw Hat hover" class="product-image hover-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Straw Hat</h3>
+                        <p class="price">$29.00</p>
+                    </div>
+                    <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card shop-item" data-category="top">
+                    <div class="product-image-container">
+                        <img src="images/cl4.jpg" alt="Jean Blazer" class="product-image default-image">
+                        <img src="images/cl5.jpg" alt="Jean Blazer hover" class="product-image hover-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Jean Blazer</h3>
+                        <p class="price">$110.00</p>
+                    </div>
+                    <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card shop-item" data-category="bag">
+                    <div class="product-image-container">
+                        <img src="images/clot1.jpg" alt="Linen Tote" class="product-image default-image">
+                        <img src="images/clot2.jpg" alt="Linen Tote hover" class="product-image hover-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>Linen Tote</h3>
+                        <p class="price">$35.00</p>
+                    </div>
+                    <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card shop-item" data-category="top">
+                    <div class="product-image-container">
+                        <img src="images/clot3.jpeg" alt="White Top" class="product-image default-image">
+                        <img src="images/cl9.jpg" alt="White Top hover" class="product-image hover-image">
+                    </div>
+                    <div class="product-info">
+                        <h3>White Top</h3>
+                        <p class="price">$42.00</p>
+                    </div>
+                    <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-logo-container">
+                <h2 class="footer-logo">Sakura Blossoming</h2>
+                <hr class="footer-divider">
+            </div>
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <nav>
+                        <ul>
+                            <li><a href="shop.html">Shop</a></li>
+                            <li><a href="#">Gift Card</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="#">Journal</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="footer-column">
+                    <nav>
+                        <ul>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Shipping & Returns</a></li>
+                            <li><a href="#">Store Policy</a></li>
+                            <li><a href="#">Payments</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="footer-column">
+                    <p>info@my-domain.com</p>
+                    <p>500 Terry Francine Street</p>
+                    <p>San Francisco, CA 94158</p>
+                    <p>Tel: 123-456-7890</p>
+                </div>
+                <div class="footer-column">
+                    <p>Sign up. Stay stylish!</p>
+                    <form class="newsletter-form">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" class="footer-input" placeholder="Enter your email"
+                            required>
+                        <div class="checkbox-container">
+                            <input type="checkbox" id="subscribe" name="subscribe">
+                            <label for="subscribe">Yes, subscribe me to your newsletter. *</label>
+                        </div>
+                        <button type="submit" class="footer-button">Subscribe Now</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom-bar">
+            <p>© 2025 by Sakura Blossoming. Powered and secured by <a href="#">Maia</a></p>
+        </div>
+    </footer>
+    <div class="chat-icon">
+        <i class="fa-solid fa-comment-dots"></i>
+    </div>
+
+    <div class="modal hidden" id="login-modal">
+        <div class="modal-content">
+            <button class="close-btn" aria-label="Close login form">&times;</button>
+            <h2>Log In</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-email">Email or Username</label>
+                    <input type="text" id="login-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" name="password" required>
+                </div>
+                <button type="submit" class="modal-button">Log In</button>
+                <p class="form-link">Forgot password?</p>
+                <p class="form-link">Don't have an account? Sign Up</p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
